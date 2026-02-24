@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in · Nature</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, sans-serif;
+        }
+
+        body {
+            background: #daece5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+
+        .login-card {
+            background: white;
+            border-radius: 2rem;
+            padding: 2.5rem 2rem;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 25px 35px -12px #235544;
+        }
+
+        h2 {
+            color: #154e3b;
+            margin-bottom: 2rem;
+            border-left: 7px solid #328f71;
+            padding-left: 1.2rem;
+        }
+
+        label {
+            font-weight: 600;
+            color: #154e3b;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        input {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            margin-bottom: 1.8rem;
+            border: 1px solid #c7e0d4;
+            border-radius: 40px;
+            background: #f8fffc;
+            font-size: 1rem;
+        }
+
+        button {
+            background: #1b5c47;
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0f4233;
+        }
+
+        .links {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .links a {
+            color: #1d614b;
+            text-decoration: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-card">
+        <h2>🔐 log in</h2>
+        <form>
+            <label for="email">email</label>
+            <input type="email" id="email" placeholder="me@forest.com" required>
+            <label for="password">password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+            <button type="submit">login</button>
+            <div class="links">
+                <a href="signup.html">➡️ create account</a>
+                <a href="index.html">🌿 home</a>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

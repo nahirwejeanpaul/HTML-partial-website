@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index · nature</title>
+    <!-- absolutely minimal styling: only to preserve basic layout and avoid huge images -->
+    <style>
+        /* just enough so images don't overflow, no colours or decoration */
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background: white;
+        }
+
+        #container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 8px;
+            margin-bottom: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: blue;
+        }
+
+        .hero {
+            margin-bottom: 32px;
+            border: 1px solid #eee;
+        }
+
+        .grid-three {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .grid-card {
+            border: 1px solid #ddd;
+            padding: 4px;
+        }
+
+        .grid-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .footer-cities {
+            border-top: 2px solid #aaa;
+            padding: 16px 0;
+            margin-top: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cities-list span {
+            margin-right: 32px;
+        }
+
+        .auth-buttons a {
+            margin-left: 12px;
+        }
+
+        hr {
+            margin: 24px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+
+        <!-- header with exactly: Header, Home, Service, Login, Sign up (as text) -->
+        <div class="header-row">
+            <div><strong>🌿 Header</strong> (logo)</div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Service</a>
+                <a href="login.html">Login</a>
+                <a href="sign-up.html">Sign up</a>
+            </div>
+            <!-- additional sign-up/login buttons as per description (also link) -->
+            <div class="auth-buttons">
+                <a href="sign-up.html">[sign up]</a>
+                <a href="login.html">[login]</a>
+            </div>
+        </div>
+
+        <!-- MAIN NATURE PICTURE (large) -->
+        <div class="hero">
+            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=1800&auto=format&fit=crop"
+                alt="Wide nature landscape with lake and mountains">
+        </div>
+
+        <!-- THREE NATURE PICTURES below (exactly three) -->
+        <div class="grid-three">
+            <div class="grid-card">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1800&auto=format&fit=crop"
+                    alt="Forest with sun rays">
+                <p>🌲 woodland</p>
+            </div>
+            <div class="grid-card">
+                <img src="https://images.unsplash.com/photo-1475113548554-5a36f1f523d6?q=80&w=1800&auto=format&fit=crop"
+                    alt="Coastline and cliffs">
+                <p>🌊 coastline</p>
+            </div>
+            <div class="grid-card">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop"
+                    alt="Mountain wildflowers">
+                <p>⛰️ mountain</p>
+            </div>
+        </div>
+
+        <!-- FOOTER with LONDON, PARIS, TOKYO (exactly as plain text) -->
+        <div class="footer-cities">
+            <div class="cities-list">
+                <span>London</span>
+                <span>Paris</span>
+                <span>Tokyo</span>
+            </div>
+            <div>— footer cities —</div>
+        </div>
+</body>
+
+</html>
